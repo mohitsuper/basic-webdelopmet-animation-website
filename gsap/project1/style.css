@@ -1,0 +1,37 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html,body{
+    width: 100%;
+    overflow-x: hidden;
+    height: 100%;
+}
+.box{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: #000;
+    width: 100%;
+    height: 100vh;
+    color: white;
+}
+
+.box2{
+    background: royalblue;
+    white-space: nowrap;
+}
+
+.box2 h1{
+    word-wrap: nowrap;
+    font-size: 40vw;
+    
+}
+
+.box .moving{
+    background: crimson;
+    width: 300px;
+    height: 300px;
+}

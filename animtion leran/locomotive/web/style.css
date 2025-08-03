@@ -1,0 +1,41 @@
+*{
+    margin: 0;
+    padding:0;
+    box-sizing: border-box;
+}
+html,body{
+    width: 100%;
+    height: fit-content;
+}
+
+#main{
+    width: 100%;
+}
+
+#page-1{
+    width: 100%;
+    height: 100vh;
+    background-color: #b96262;
+}
+#page-2{
+    width: 100%;
+    height: 100vh;
+    justify-content: center;
+    align-items: center;
+    display: flex;
+    padding: 2vw;
+    background-color: #62b99c;
+}
+
+#page-2 img{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: top;
+    
+}
+#page-3{
+    width: 100%;
+    height: 100vh;
+    background-color: #7962b9;
+}

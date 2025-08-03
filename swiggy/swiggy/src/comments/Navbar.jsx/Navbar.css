@@ -1,0 +1,67 @@
+@font-face {
+    font-family: "bold-font";
+    src: url("./asstes/fonts/bold.ttf");
+  }
+
+
+  
+
+.nav-main{
+    padding: 1vw 10vw;
+    position:  sticky;
+    top: 0;
+    z-index: 200;
+    background: #fff;
+}
+
+.nav-main .nav-city a{
+    font-family: bold-font;
+    position: relative;
+    color: #222;
+    text-transform: capitalize;
+    font-size: 1vw;
+}
+.nav-main .nav-city a::after{
+    content: "";
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    height: 1px;
+    width: 100%;
+    background: #222;
+}
+
+.nav-main .nav-city:hover a::after{
+    background: #E74F2B;
+}
+
+.nav-links{
+    gap: 3vw;
+    margin-left: 30vw;
+}
+
+@font-face {
+    font-family: "light-font";
+    src: url("./asstes/fonts/bold.tff");
+}
+.nav-links .nav-links-items{
+    gap:.5vw;
+    color: #333;
+    font-size: 1.2vw;
+    font-family: light-font;
+}
+.nav-links .nav-links-items a{
+    font-weight: 200;
+
+}
+
+.nav-main .nav-city  .icon{
+    font-size: 1.8vw;    
+    color: #E74F2B;
+    font-weight: 700;
+}
+
+.nav-main .nav-city:hover a{
+    color: #E74F2B;
+}
+
